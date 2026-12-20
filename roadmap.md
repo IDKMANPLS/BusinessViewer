@@ -1,7 +1,9 @@
-# Roadmap
+# Vision Painting rebuild
 
-- [x] Smooth toggles, menu and section animations
-- [x] Premium animation and interactive content
-- [x] Complete Franco's Mechanical HVAC rebrand
-- [x] Verify all routes, mobile layout, bilingual content, and SEO metadata
-- [ ] Add genuine Franco's Mechanical reviews when supplied by the owner
+- [ ] Replace branding, design, imagery, and all public page content
+- [ ] Complete services, work gallery, reviews, about, areas, contact, and legal pages
+- [ ] Add accessible comparison and color inspiration interactions
+- [ ] Add secure multi-step estimate requests and private photo storage
+- [ ] Verify routes, interactions, mobile layout, and security
+- [ ] Owner confirmation: project photography, hours, current rating, publication approval
+- [ ] Configure real estimate notification inbox and delivery service (awaiting owner details)

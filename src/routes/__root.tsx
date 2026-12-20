@@ -15,7 +15,7 @@ import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { StickyCallBar } from "@/components/site/StickyCallBar";
 import { PageTransition } from "@/components/site/PageTransition";
-import { LanguageProvider } from "@/lib/i18n";
+
 
 function NotFoundComponent() {
   return (
@@ -82,14 +82,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Franco's Mechanical | HVAC in Windsor, CA" },
+      { title: "Vision Painting & Coatings | Painting Contractor in Redwood Valley, CA" },
       {
         name: "description",
         content:
-          "Expert HVAC installation and repair in Windsor, CA. Responsive service, professional craftsmanship and transparent pricing.",
+          "Experienced, woman-owned painting contractor serving Mendocino, Lake, and Northern Sonoma counties. Interior and exterior painting, refinishing, and restoration. Licensed since 1991.",
       },
-      { name: "author", content: "Franco's Mechanical" },
-      { property: "og:site_name", content: "Franco's Mechanical" },
+      { name: "author", content: "Vision Painting & Coatings" },
+      { property: "og:site_name", content: "Vision Painting & Coatings" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -98,13 +98,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap",
       },
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "icon", href: "/favicon.png", type: "image/png" },
     ],
   }),
   shellComponent: RootShell,
@@ -132,11 +132,12 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <LanguageProvider>
+      
         <div className="min-h-screen bg-background text-foreground">
           <SiteHeader />
           {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-          <main>
+          <a href="#main" className="skip-link">Skip to content</a>
+          <main id="main">
             <PageTransition>
               <Outlet />
             </PageTransition>
@@ -144,7 +145,7 @@ function RootComponent() {
           <SiteFooter />
           <StickyCallBar />
         </div>
-      </LanguageProvider>
+      
     </QueryClientProvider>
   );
 }
